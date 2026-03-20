@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Molty's Coastal Run | Tropical Endless Runner</title>
+    <meta name="description" content="A vibrant, chaotic tropical beach endless runner. Escape the seagulls and jump over sandcastles!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container" role="application" aria-label="Endless runner game">
+        <header class="game-ui">
+            <div class="score-board">
+                <span id="distance-display">Distance: 0m</span>
+                <span id="high-score-display">High Score: 0m</span>
+            </div>
+        </header>
+
+        <canvas id="game-canvas"></canvas>
+
+        <div id="start-screen" class="overlay">
+            <h1>Molty's Coastal Run</h1>
+            <p>Help Molty the Lobster scuttle across the beach!</p>
+            <div class="controls-hint">
+                <span>[Space] / [Up] Jump</span>
+                <span>[Down] Duck</span>
+            </div>
+            <button id="start-button" aria-label="Start Game">Start Scuttling</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <h2>Wipeout!</h2>
+            <p id="final-distance">Final Distance: 0m</p>
+            <button id="restart-button" aria-label="Restart Game">Try Again</button>
+        </div>
+
+        <!-- ARIA Live Region for Screen Readers -->
+        <div id="game-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
